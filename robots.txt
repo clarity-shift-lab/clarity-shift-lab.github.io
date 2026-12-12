@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clarity-shift-lab.github.io/sitemap.xml
